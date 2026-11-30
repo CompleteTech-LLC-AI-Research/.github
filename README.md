@@ -1,3 +1,5 @@
+![Flat icon of a document page with a thick royal blue outline and folded corner, an azure disc with two azure bars, and one gold heart on a pale background](docs/images/banner.png)
+
 # CompleteTech-LLC-AI-Research community files
 
 This repository holds the organization profile and the default community health

@@ -1,0 +1,73 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "e86c386d9f9cf03b1adbffb666961c0872da99abc655ed2f233535c63a92441b",
+ "inputs": {
+  "description": "Organization profile and community health files for CompleteTech-LLC-AI-Research.",
+  "icon_sha256": "6cc93d709f566744f5c1f4ec536025f831057b54cf5e3d629a045454541dbd19",
+  "language": null,
+  "license": null,
+  "override_sha256": null,
+  "owner": "CompleteTech-LLC-AI-Research",
+  "repo": ".github",
+  "topics": [
+   "community-health",
+   "complete-tech-ai-research",
+   "documentation",
+   "organization-profile"
+  ],
+  "type": "github-profile",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 126967,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      128.2,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Org profile"
+    },
+    {
+     "box": [
+      660.2,
+      243.0,
+      133.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Health files"
+    },
+    {
+     "box": [
+      805.7,
+      243.0,
+      175.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Documentation"
+    }
+   ],
+   "fingerprint": "e86c386d9f9cf03b1adbffb666961c0872da99abc655ed2f233535c63a92441b",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1399520858,
+   "scale": 2,
+   "sha256": "8bfcf0870a50b84b380cdbfb113887ee6438c04fad0e6f268bcd2c1e7bc5c92d"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
