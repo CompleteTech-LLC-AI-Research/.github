@@ -4,7 +4,7 @@
 
 This repository holds the organization profile and the default community health
 files for the [CompleteTech-LLC-AI-Research](https://github.com/CompleteTech-LLC-AI-Research)
-organization, stewarded by [Complete Tech LLC](https://complete.tech).
+organization, stewarded by [CompleteTech LLC](https://complete.tech).
 GitHub applies the health files to any repository in the organization that does not define its own.
 
 - [Organization profile](profile/README.md): the page shown on the organization's GitHub home
