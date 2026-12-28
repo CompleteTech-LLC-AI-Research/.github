@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Open research tools and experiments on AI coding agents, context management, and evaluation.</strong><br>
-  Stewarded by <a href="https://complete.tech">Complete Tech LLC</a>.
+  Stewarded by <a href="https://complete.tech">CompleteTech LLC</a>.
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 ## Where to start
 
-- [`jev-context-fabric`](https://github.com/CompleteTech-LLC-AI-Research/jev-context-fabric): local-first, source-backed memory layer for coding agents.
+- [`jev-context-fabric`](https://github.com/Jev-Engineering/jev-context-fabric): local-first, source-backed memory layer for coding agents.
 - [`pokemon-harness`](https://github.com/CompleteTech-LLC-AI-Research/pokemon-harness): memory-first automation harness for Pokemon Red, Blue and Yellow with an MCP server.
 - [`beyond-the-token-bottleneck`](https://github.com/CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck): an Obsidian research wiki on latent-space reasoning and inter-agent communication.
 
@@ -43,18 +43,18 @@
 
 | Area | Repository | What it is |
 | --- | --- | --- |
-| **Jev agent tooling** | [`jev-context-fabric`](https://github.com/CompleteTech-LLC-AI-Research/jev-context-fabric) | Local-first, source-backed memory layer for coding agents with an installer for eight harnesses and reversible /prune |
+| **Jev agent tooling** | [`jev-context-fabric`](https://github.com/Jev-Engineering/jev-context-fabric) | Local-first, source-backed memory layer for coding agents with an installer for eight harnesses and reversible /prune |
 |  | [`jev-prune-kit`](https://github.com/CompleteTech-LLC-AI-Research/jev-prune-kit) | Capability-aware context-pruning installer and Jev assessment engine for coding agents; experimental, not live-host tested |
 |  | [`jev-codex-approval`](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) | Experimental typed JEV approval preflight for Codex with deterministic policy gates and Guardian fallback |
-| **Codex tooling** | [`codex-plaintext-collab`](https://github.com/CompleteTech-LLC-AI-Research/codex-plaintext-collab) | Patch for OpenAI Codex CLI that disables encryption of inter-agent (subagent) messages, with build and update-safe install tooling |
+| **Codex tooling** | [`codex-plaintext-collab`](https://github.com/CompleteTech-Agent-Tools/codex-plaintext-collab) | Patch for OpenAI Codex CLI that disables encryption of inter-agent (subagent) messages, with build and update-safe install tooling |
 | **Games and agents** | [`pokemon-harness`](https://github.com/CompleteTech-LLC-AI-Research/pokemon-harness) | Memory-first automation harness for Pokemon Red, Blue and Yellow with a typed Session API and MCP server |
 |  | [`ai-self-replication-study`](https://github.com/CompleteTech-LLC-AI-Research/ai-self-replication-study) | Modular AI agent system combining language models with shell command execution and file manipulation |
 | **Data and visualization** | [`jev-311-heatmap`](https://github.com/CompleteTech-LLC-AI-Research/jev-311-heatmap) | NYC 311 complaint heatmaps built with Jev: reproducible pipeline and interactive geographic visualizations |
-|  | [`england-crime-atlas`](https://github.com/CompleteTech-LLC-AI-Research/england-crime-atlas) | Interactive England crime map with regional conviction demographics and detailed offence codes from official open data |
+|  | [`england-crime-atlas`](https://github.com/CompleteTech-Data/england-crime-atlas) | Interactive England crime map with regional conviction demographics and detailed offence codes from official open data |
 |  | [`buffons-match-lab`](https://github.com/CompleteTech-LLC-AI-Research/buffons-match-lab) | Interactive Buffon's needle laboratory with Monte Carlo experiments, Rapier rigid-body physics, and reproducible exports |
 | **Research and papers** | [`beyond-the-token-bottleneck`](https://github.com/CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck) | Obsidian research wiki on latent-space reasoning and inter-agent communication beyond the discrete token bottleneck |
-| **Integrations and notes** | [`openclaw-mautic-plugin`](https://github.com/CompleteTech-LLC-AI-Research/openclaw-mautic-plugin) | OpenClaw plugin for controlled Mautic CRM operations: typed API tools, webhooks and guarded maintenance |
-|  | [`clawexplorer.ai-changelog`](https://github.com/CompleteTech-LLC-AI-Research/clawexplorer.ai-changelog) | Public summary-only release notes and feed links for the ClawExplorer.ai events directory |
+| **Integrations and notes** | [`openclaw-mautic-plugin`](https://github.com/CompleteTech-Agent-Tools/openclaw-mautic-plugin) | OpenClaw plugin for controlled Mautic CRM operations: typed API tools, webhooks and guarded maintenance |
+|  | [`clawexplorer.ai-changelog`](https://github.com/CompleteTech-Directories/clawexplorer.ai-changelog) | Public summary-only release notes and feed links for the ClawExplorer.ai events directory |
 | **Operations** | [`gemma4good.home.complete.tech`](https://github.com/CompleteTech-LLC-AI-Research/gemma4good.home.complete.tech) | Local operations scaffold for gemma4good.home.complete.tech |
 | **Organization** | [`.github`](https://github.com/CompleteTech-LLC-AI-Research/.github) | Organization profile and community health files for CompleteTech-LLC-AI-Research. |
 
@@ -68,9 +68,9 @@ authors; the forks are kept for our own reference and experiments.
 - [`factorio-learning-environment`](https://github.com/CompleteTech-LLC-AI-Research/factorio-learning-environment): fork of [JackHopkins/factorio-learning-environment](https://github.com/JackHopkins/factorio-learning-environment).
 - [`hyperflare-inference`](https://github.com/CompleteTech-LLC-AI-Research/hyperflare-inference): fork of [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference).
 - [`llama.cpp`](https://github.com/CompleteTech-LLC-AI-Research/llama.cpp): fork of [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp).
-- [`modex`](https://github.com/CompleteTech-LLC-AI-Research/modex): fork of [TypeSafeAI/modex](https://github.com/TypeSafeAI/modex), an open desktop coding agent with a CLI.
+- [`modex`](https://github.com/CompleteTech-Agent-Tools/modex): fork of [TypeSafeAI/modex](https://github.com/TypeSafeAI/modex), an open desktop coding agent with a CLI.
 - [`Recursive-Self-Improving-Loopers`](https://github.com/CompleteTech-LLC-AI-Research/Recursive-Self-Improving-Loopers): fork of [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers).
-- [`screenbox`](https://github.com/CompleteTech-LLC-AI-Research/screenbox): fork of [dklymentiev/screenbox](https://github.com/dklymentiev/screenbox), virtual desktops for AI agents.
+- [`screenbox`](https://github.com/CompleteTech-Agent-Tools/screenbox): fork of [dklymentiev/screenbox](https://github.com/dklymentiev/screenbox), virtual desktops for AI agents.
 - [`universal-brain`](https://github.com/CompleteTech-LLC-AI-Research/universal-brain): fork of [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain).
 
 ## Archived
